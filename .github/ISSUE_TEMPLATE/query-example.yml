@@ -1,0 +1,17 @@
+name: Share a SQL example
+description: Suggest a small example that would make a useful regression test.
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: A SQLite example
+      description: Include the schema, a few invented input rows, and the two SELECT queries.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Which result should survive the reduction?
+      description: Give the result key, the column, and the before and after values.
+    validations:
+      required: true

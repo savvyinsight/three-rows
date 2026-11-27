@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "three-rows"
+version = "0.1.0"
+description = "Shrink a SQL result mismatch to a small, replayable SQLite fixture"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "savvyinsight"}]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Database"]
+
+[project.urls]
+Repository = "https://github.com/savvyinsight/three-rows"
+
+[project.scripts]
+three-rows = "three_rows.cli:main"
+
+[tool.setuptools]
+packages = ["three_rows"]
